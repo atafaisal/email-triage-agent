@@ -1,0 +1,282 @@
+[
+  {
+    "expected": "kyc_verification",
+    "ticket": {
+      "ticket_id": "TKT-1001",
+      "category": "kyc_verification",
+      "priority": "high",
+      "summary": "User reports that their PAN card scan is consistently rejected during the onboarding process, preventing successful verification.",
+      "owner_team": "onboarding_support",
+      "status": "open"
+    },
+    "input_tokens": 248,
+    "output_tokens": 39,
+    "cost": 1.251e-05
+  },
+  {
+    "expected": "kyc_verification",
+    "ticket": {
+      "ticket_id": "TKT-1002",
+      "category": "kyc_verification",
+      "priority": "medium",
+      "summary": "User reports a name mismatch error during verification against Aadhaar records.",
+      "owner_team": "onboarding_support",
+      "status": "open"
+    },
+    "input_tokens": 249,
+    "output_tokens": 32,
+    "cost": 1.163e-05
+  },
+  {
+    "expected": "kyc_verification",
+    "ticket": {
+      "ticket_id": "TKT-1003",
+      "category": "kyc_verification",
+      "priority": "high",
+      "summary": "Video KYC call disconnected twice, leaving the verification status stuck in pending.",
+      "owner_team": "onboarding_support",
+      "status": "open"
+    },
+    "input_tokens": 251,
+    "output_tokens": 39,
+    "cost": 1.26e-05
+  },
+  {
+    "expected": "payment_issue",
+    "ticket": {
+      "ticket_id": "TKT-1004",
+      "category": "payment_issue",
+      "priority": "high",
+      "summary": "Customer reports that a refund promised 10 days ago has not been received.",
+      "owner_team": "payments_support",
+      "status": "open"
+    },
+    "input_tokens": 254,
+    "output_tokens": 34,
+    "cost": 1.204e-05
+  },
+  {
+    "expected": "payment_issue",
+    "ticket": {
+      "ticket_id": "TKT-1005",
+      "category": "payment_issue",
+      "priority": "high",
+      "summary": "The user reports being debited twice for a single transaction, indicating a potential duplicate payment error that requires immediate investigation.",
+      "owner_team": "payments_support",
+      "status": "open"
+    },
+    "input_tokens": 247,
+    "output_tokens": 41,
+    "cost": 1.274e-05
+  },
+  {
+    "expected": "payment_issue",
+    "ticket": {
+      "ticket_id": "TKT-1006",
+      "category": "payment_issue",
+      "priority": "high",
+      "summary": "The user reports that yesterday's settlements have not been received in their bank account, indicating a potential settlement delay.",
+      "owner_team": "payments_support",
+      "status": "open"
+    },
+    "input_tokens": 247,
+    "output_tokens": 40,
+    "cost": 1.261e-05
+  },
+  {
+    "expected": "api_integration",
+    "ticket": {
+      "ticket_id": "TKT-1007",
+      "category": "api_integration",
+      "priority": "high",
+      "summary": "The verification API is returning 500 errors for every request since this morning, indicating a critical service outage.",
+      "owner_team": "developer_support",
+      "status": "open"
+    },
+    "input_tokens": 256,
+    "output_tokens": 41,
+    "cost": 1.301e-05
+  },
+  {
+    "expected": "api_integration",
+    "ticket": {
+      "ticket_id": "TKT-1008",
+      "category": "api_integration",
+      "priority": "high",
+      "summary": "Webhook signature verification is failing in the production environment, although it works correctly in sandbox. This indicates a potential configuration or key mismatch issue.",
+      "owner_team": "developer_support",
+      "status": "open"
+    },
+    "input_tokens": 252,
+    "output_tokens": 46,
+    "cost": 1.354e-05
+  },
+  {
+    "expected": "api_integration",
+    "ticket": {
+      "ticket_id": "TKT-1009",
+      "category": "api_integration",
+      "priority": "high",
+      "summary": "The partner reports that their app crashes on Android 14 when opening the camera using your SDK. This indicates a critical integration fault requiring immediate investigation.",
+      "owner_team": "developer_support",
+      "status": "open"
+    },
+    "input_tokens": 255,
+    "output_tokens": 48,
+    "cost": 1.389e-05
+  },
+  {
+    "expected": "account_access",
+    "ticket": {
+      "ticket_id": "TKT-1010",
+      "category": "account_access",
+      "priority": "medium",
+      "summary": "User is locked out of their account after three incorrect password attempts.",
+      "owner_team": "account_support",
+      "status": "open"
+    },
+    "input_tokens": 247,
+    "output_tokens": 31,
+    "cost": 1.144e-05
+  },
+  {
+    "expected": "account_access",
+    "ticket": {
+      "ticket_id": "TKT-1011",
+      "category": "account_access",
+      "priority": "high",
+      "summary": "User reports that the OTP expires immediately upon entry, preventing successful authentication.",
+      "owner_team": "account_support",
+      "status": "open"
+    },
+    "input_tokens": 247,
+    "output_tokens": 32,
+    "cost": 1.157e-05
+  },
+  {
+    "expected": "account_access",
+    "ticket": {
+      "ticket_id": "TKT-1012",
+      "category": "account_access",
+      "priority": "high",
+      "summary": "User cannot log in after changing their mobile number, likely due to OTP or authentication issues.",
+      "owner_team": "account_support",
+      "status": "open"
+    },
+    "input_tokens": 249,
+    "output_tokens": 36,
+    "cost": 1.215e-05
+  },
+  {
+    "expected": "product_question",
+    "ticket": {
+      "ticket_id": "TKT-1013",
+      "category": "product_question",
+      "priority": "low",
+      "summary": "Customer inquiring about per-verification pricing for volumes exceeding 1 lakh checks per month.",
+      "owner_team": "sales_support",
+      "status": "open"
+    },
+    "input_tokens": 253,
+    "output_tokens": 36,
+    "cost": 1.227e-05
+  },
+  {
+    "expected": "product_question",
+    "ticket": {
+      "ticket_id": "TKT-1014",
+      "category": "product_question",
+      "priority": "low",
+      "summary": "The customer is inquiring whether the product supports verification of international passports for NRI customers.",
+      "owner_team": "sales_support",
+      "status": "open"
+    },
+    "input_tokens": 251,
+    "output_tokens": 36,
+    "cost": 1.221e-05
+  },
+  {
+    "expected": "product_question",
+    "ticket": {
+      "ticket_id": "TKT-1015",
+      "category": "product_question",
+      "priority": "low",
+      "summary": "The sender is inquiring about the process to obtain sandbox access for evaluating the company's APIs.",
+      "owner_team": "sales_support",
+      "status": "open"
+    },
+    "input_tokens": 249,
+    "output_tokens": 37,
+    "cost": 1.228e-05
+  },
+  {
+    "expected": "complaint",
+    "ticket": {
+      "ticket_id": "TKT-1016",
+      "category": "complaint",
+      "priority": "high",
+      "summary": "Customer expresses dissatisfaction with unresponsive support, noting no replies for a week and labeling the service unacceptable.",
+      "owner_team": "customer_success",
+      "status": "open"
+    },
+    "input_tokens": 253,
+    "output_tokens": 38,
+    "cost": 1.253e-05
+  },
+  {
+    "expected": "complaint",
+    "ticket": {
+      "ticket_id": "TKT-1017",
+      "category": "complaint",
+      "priority": "high",
+      "summary": "Customer is escalating to management due to dissatisfaction with support, stating that tickets are being closed without resolution.",
+      "owner_team": "customer_success",
+      "status": "open"
+    },
+    "input_tokens": 250,
+    "output_tokens": 38,
+    "cost": 1.244e-05
+  },
+  {
+    "expected": "other",
+    "ticket": {
+      "ticket_id": "TKT-1018",
+      "category": "product_question",
+      "priority": "low",
+      "summary": "The sender is inquiring about the company's registered office address for vendor record-keeping purposes.",
+      "owner_team": "sales_support",
+      "status": "open"
+    },
+    "input_tokens": 248,
+    "output_tokens": 37,
+    "cost": 1.225e-05
+  },
+  {
+    "expected": "other",
+    "ticket": {
+      "ticket_id": "TKT-1019",
+      "category": "product_question",
+      "priority": "low",
+      "summary": "A CA firm is inquiring about establishing a referral partnership. This is a business development request rather than a technical support issue.",
+      "owner_team": "sales_support",
+      "status": "open"
+    },
+    "input_tokens": 250,
+    "output_tokens": 43,
+    "cost": 1.309e-05
+  },
+  {
+    "expected": "kyc_verification",
+    "ticket": {
+      "ticket_id": "TKT-1020",
+      "category": "kyc_verification",
+      "priority": "high",
+      "summary": "Customer reports repeated PAN verification failures blocking loan disbursal scheduled for tomorrow. Urgent resolution requested.",
+      "owner_team": "onboarding_support",
+      "status": "open"
+    },
+    "input_tokens": 262,
+    "output_tokens": 38,
+    "cost": 1.28e-05
+  }
+]
